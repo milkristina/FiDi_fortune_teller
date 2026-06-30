@@ -1,1 +1,3 @@
-# FiDi_fortune_teller
+FiDi_fortune_teller
+
+Kodukas ateities kartom
